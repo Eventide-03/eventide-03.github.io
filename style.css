@@ -222,3 +222,32 @@ body.dc .card h3 { color: var(--gold); }
   table { font-size: 15px; }
   th, td { padding: 8px 6px; }
 }
+
+/* Append to the site's style.css: Idle Bakery: Cinnamon Tycoon's pages use
+   its cafe palette (docs/JUICE_AUDIO_L10N.md 1). */
+body.cb {
+  --bg: #F6EAD6;
+  --bg-2: #FFF8EC;
+  --panel: #FFF8EC;
+  --line: #DECDB4;
+  --text: #3B2A24;
+  --muted: #6B5248;
+  --gold: #9A4A22;
+  --pink: #8E3F58;
+  --orange: #E59C63;
+  --sea: #5FB5AE;
+  --sand: #F6E3B8;
+  color-scheme: light;
+}
+body.cb a:hover { color: #6B4636; }
+body.cb header img, body.cb .hero img { image-rendering: auto; }
+body.cb .hero h1 .accent { color: var(--gold); }
+body.cb .card h3 { color: var(--gold); }
+
+/* A card with its own Support and Privacy links (a link cannot hold links). */
+div.app-card h2 a { color: var(--text); text-decoration: none; }
+div.app-card h2 a:hover { color: var(--gold); }
+.app-card .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 22px; margin-top: 4px; }
+.app-card .links a { padding: 8px 0; color: var(--muted); font-weight: 700; text-decoration: none; }
+.app-card .links a:hover { color: var(--gold); text-decoration: underline; }
+.app-card .links a.more { flex-basis: 100%; margin-top: 0; padding-bottom: 2px; color: var(--gold); }
