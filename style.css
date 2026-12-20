@@ -251,3 +251,7 @@ div.app-card h2 a:hover { color: var(--gold); }
 .app-card .links a { padding: 8px 0; color: var(--muted); font-weight: 700; text-decoration: none; }
 .app-card .links a:hover { color: var(--gold); text-decoration: underline; }
 .app-card .links a.more { flex-basis: 100%; margin-top: 0; padding-bottom: 2px; color: var(--gold); }
+
+/* Cinnamon Tycoon screenshots are portrait: four across, two on phones. */
+body.cb .shots { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 720px) { body.cb .shots { grid-template-columns: repeat(2, 1fr); } }
