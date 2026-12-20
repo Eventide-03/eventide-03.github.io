@@ -223,7 +223,7 @@ body.dc .card h3 { color: var(--gold); }
   th, td { padding: 8px 6px; }
 }
 
-/* Append to the site's style.css: Idle Bakery: Cinnamon Tycoon's pages use
+/* Append to the site's style.css: Cinnamon Tycoon: Idle Bakery's pages use
    its cafe palette (docs/JUICE_AUDIO_L10N.md 1). */
 body.cb {
   --bg: #F6EAD6;
