@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "spotlight": [
+  {
+   "deck": "superpowers",
+   "from": "2026-12-21",
+   "to": "2026-12-27"
+  },
+  {
+   "deck": "mythic_beasts",
+   "from": "2026-12-28",
+   "to": "2027-01-03"
+  }
+ ],
+ "events": [
+  {
+   "id": "winter_wonder",
+   "from": "2026-12-15",
+   "to": "2027-01-06",
+   "deck": {
+    "id": "winter_wonder",
+    "name": "Winter Wonderland",
+    "tier": "all",
+    "color": "9FE8FF",
+    "free": true,
+    "blurb": "Snow days, cold toes, cozy chaos.",
+    "cards": [
+     [
+      "Building an igloo",
+      1
+     ],
+     [
+      "Ice skating",
+      1
+     ],
+     [
+      "Hot chocolate",
+      1
+     ],
+     [
+      "Snow angel",
+      1
+     ],
+     [
+      "Sledding down a hill",
+      1
+     ],
+     [
+      "Penguin waddle",
+      1
+     ],
+     [
+      "Mittens",
+      1
+     ],
+     [
+      "Icicles",
+      1
+     ],
+     [
+      "Snowplow",
+      1
+     ],
+     [
+      "Polar bear",
+      1
+     ],
+     [
+      "Earmuffs",
+      1
+     ],
+     [
+      "Fireplace",
+      1
+     ],
+     [
+      "Shoveling the driveway",
+      1
+     ],
+     [
+      "Catching snowflakes on your tongue",
+      1
+     ],
+     [
+      "Frozen car door",
+      2
+     ],
+     [
+      "Slipping on black ice",
+      2
+     ],
+     [
+      "Cozy sweater weather",
+      2
+     ],
+     [
+      "Wrapping up in five layers",
+      2
+     ],
+     [
+      "Snowball in the face",
+      2
+     ],
+     [
+      "Waddling in snow boots",
+      2
+     ],
+     [
+      "Ice fishing",
+      2
+     ],
+     [
+      "Snow day announcement",
+      2
+     ],
+     [
+      "Scraping the windshield",
+      2
+     ],
+     [
+      "Toasting marshmallows by the fire",
+      2
+     ],
+     [
+      "Ski lift",
+      2
+     ],
+     [
+      "Making a snow fort",
+      2
+     ],
+     [
+      "Steam from your breath",
+      2
+     ],
+     [
+      "Tongue stuck to a frozen pole",
+      3
+     ],
+     [
+      "Static hair from a wool hat",
+      3
+     ],
+     [
+      "Snowboard wipeout",
+      3
+     ],
+     [
+      "Winter Olympics bobsled",
+      3
+     ],
+     [
+      "Hibernating like a bear",
+      3
+     ],
+     [
+      "Avalanche warning",
+      3
+     ],
+     [
+      "Igloo with a doorbell",
+      3
+     ],
+     [
+      "Snow globe being shaken",
+      3
+     ],
+     [
+      "Ice sculpture contest",
+      3
+     ],
+     [
+      "Frozen pipes",
+      3
+     ],
+     [
+      "Polar bear plunge",
+      3
+     ],
+     [
+      "Cross-country skiing",
+      3
+     ],
+     [
+      "Leaving footprints in fresh snow",
+      3
+     ],
+     [
+      "Losing a glove in a snowbank",
+      3
+     ]
+    ]
+   }
+  }
+ ]
+}

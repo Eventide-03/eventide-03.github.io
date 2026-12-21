@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JP63H5F5P5.dev.twistup.twistup"],
+        "components": [
+          { "/": "/twistup/play*", "comment": "Twistup: play a deck or mode" },
+          { "/": "/twistup/deck/*", "comment": "Twistup: open a deck" },
+          { "/": "/twistup/event/*", "comment": "Twistup: seasonal event" },
+          { "/": "/twistup/mode/*", "comment": "Twistup: open a mode" }
+        ]
+      }
+    ]
+  }
+}

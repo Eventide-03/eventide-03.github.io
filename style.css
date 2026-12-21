@@ -255,3 +255,20 @@ div.app-card h2 a:hover { color: var(--gold); }
 /* Cinnamon Tycoon screenshots are portrait: four across, two on phones. */
 body.cb .shots { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 720px) { body.cb .shots { grid-template-columns: repeat(2, 1fr); } }
+
+/* Twistup: neon party night */
+body.tw {
+  --bg: #0B0716;
+  --bg-2: #17112B;
+  --panel: #17112B;
+  --line: #2C2150;
+  --text: #FFFFFF;
+  --muted: #A9A3C9;
+  --gold: #C6FF2E;
+  --pink: #FF2E9A;
+  --orange: #FF8A1F;
+  --sea: #22E4FF;
+  color-scheme: dark;
+}
+body.tw .hero h1 .accent { color: var(--pink); text-shadow: 0 0 18px rgba(255, 46, 154, .6); }
+body.tw .card h3 { color: var(--sea); }
