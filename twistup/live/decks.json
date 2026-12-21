@@ -190,6 +190,946 @@
       3
      ]
     ]
+   },
+   "decks": {
+    "es": {
+     "id": "winter_wonder",
+     "name": "Invierno y fiestas",
+     "tier": "all",
+     "color": "9FE8FF",
+     "free": true,
+     "blurb": "Frío, fiestas y caos acogedor.",
+     "cards": [
+      [
+       "Hacer un muñeco de nieve",
+       1
+      ],
+      [
+       "Guerra de bolas de nieve",
+       1
+      ],
+      [
+       "Patinar sobre hielo",
+       1
+      ],
+      [
+       "Chocolate caliente",
+       1
+      ],
+      [
+       "Construir un iglú",
+       1
+      ],
+      [
+       "Bufanda hasta la nariz",
+       1
+      ],
+      [
+       "Dientes castañeteando de frío",
+       1
+      ],
+      [
+       "Ponerse tres suéteres",
+       1
+      ],
+      [
+       "Gorro con pompón",
+       1
+      ],
+      [
+       "Pantuflas calientitas",
+       1
+      ],
+      [
+       "Villancicos",
+       1
+      ],
+      [
+       "Estrella en la punta del árbol",
+       1
+      ],
+      [
+       "Buñuelos",
+       1
+      ],
+      [
+       "Ángel de nieve",
+       1
+      ],
+      [
+       "Ponche de frutas",
+       2
+      ],
+      [
+       "Nariz roja de frío",
+       2
+      ],
+      [
+       "Calentarse las manos con el aliento",
+       2
+      ],
+      [
+       "Guantes que no dejan usar el celular",
+       2
+      ],
+      [
+       "Película con cobija y palomitas",
+       2
+      ],
+      [
+       "Navidad en la playa con calor",
+       2
+      ],
+      [
+       "Santa Claus sudando con el traje",
+       2
+      ],
+      [
+       "Ventilador en Nochebuena",
+       2
+      ],
+      [
+       "Envolver regalos a última hora",
+       2
+      ],
+      [
+       "Abrir un regalo y que sean calcetines",
+       2
+      ],
+      [
+       "Bajar en trineo",
+       2
+      ],
+      [
+       "Resbalarse en el hielo",
+       2
+      ],
+      [
+       "Atrapar copos de nieve con la lengua",
+       2
+      ],
+      [
+       "Reno de nariz roja",
+       2
+      ],
+      [
+       "Esferas del árbol que se rompen",
+       2
+      ],
+      [
+       "Dibujar en la ventana empañada",
+       3
+      ],
+      [
+       "Lengua pegada a un poste congelado",
+       3
+      ],
+      [
+       "Esperar despierto a Santa Claus",
+       3
+      ],
+      [
+       "Suéter navideño feo",
+       3
+      ],
+      [
+       "Galletas y leche para Santa",
+       3
+      ],
+      [
+       "Duendes del Polo Norte trabajando",
+       3
+      ],
+      [
+       "Árbol gigante en la plaza",
+       3
+      ],
+      [
+       "Fogata en una noche fría",
+       3
+      ],
+      [
+       "Bolsa de agua caliente en los pies",
+       3
+      ],
+      [
+       "Ventisca que no deja ver nada",
+       3
+      ],
+      [
+       "Carámbanos colgando del techo",
+       3
+      ],
+      [
+       "Esquiar y caer rodando",
+       3
+      ],
+      [
+       "Vacaciones de diciembre",
+       3
+      ],
+      [
+       "Panetón con chocolate caliente",
+       3
+      ]
+     ]
+    },
+    "pt": {
+     "id": "winter_wonder",
+     "name": "Natal de verão",
+     "tier": "all",
+     "color": "9FE8FF",
+     "free": true,
+     "blurb": "Calor, panetone e a neve que nunca vimos.",
+     "cards": [
+      [
+       "Papai Noel suando no calor",
+       1
+      ],
+      [
+       "Amigo secreto",
+       1
+      ],
+      [
+       "Comer panetone",
+       1
+      ],
+      [
+       "Pular sete ondas",
+       1
+      ],
+      [
+       "Roupa branca no Réveillon",
+       1
+      ],
+      [
+       "Contagem regressiva para o Ano Novo",
+       1
+      ],
+      [
+       "Ceia de Natal",
+       1
+      ],
+      [
+       "Peru de Natal",
+       1
+      ],
+      [
+       "Férias escolares",
+       1
+      ],
+      [
+       "Piscina de plástico no quintal",
+       1
+      ],
+      [
+       "Picolé derretendo no sol",
+       1
+      ],
+      [
+       "Ventilador no máximo",
+       1
+      ],
+      [
+       "Fazer um boneco de neve",
+       1
+      ],
+      [
+       "Rasgar o papel do presente",
+       1
+      ],
+      [
+       "Pôr a estrela na ponta da árvore",
+       1
+      ],
+      [
+       "Uva-passa no arroz",
+       2
+      ],
+      [
+       "Tirar as frutas do panetone",
+       2
+      ],
+      [
+       "Rabanada",
+       2
+      ],
+      [
+       "Comer lentilha para dar sorte",
+       2
+      ],
+      [
+       "Guardar semente de romã na carteira",
+       2
+      ],
+      [
+       "Fila do shopping em dezembro",
+       2
+      ],
+      [
+       "Papai Noel de shopping",
+       2
+      ],
+      [
+       "Trocar o presente no dia 26",
+       2
+      ],
+      [
+       "Tia perguntando do namorado na ceia",
+       2
+      ],
+      [
+       "Ganhar presente repetido no amigo secreto",
+       2
+      ],
+      [
+       "Especial de fim de ano do Roberto Carlos",
+       2
+      ],
+      [
+       "Corrida de São Silvestre",
+       2
+      ],
+      [
+       "Neve de algodão na árvore",
+       2
+      ],
+      [
+       "Lista de metas para o ano novo",
+       2
+      ],
+      [
+       "Queima de fogos em Copacabana",
+       2
+      ],
+      [
+       "Abraçar todo mundo à meia-noite",
+       2
+      ],
+      [
+       "Ver neve pela primeira vez",
+       3
+      ],
+      [
+       "Esquiar na neve",
+       3
+      ],
+      [
+       "Patinar no gelo do shopping",
+       3
+      ],
+      [
+       "Construir um iglu",
+       3
+      ],
+      [
+       "Guerra de bola de neve",
+       3
+      ],
+      [
+       "Lareira acesa num calor de 40 graus",
+       3
+      ],
+      [
+       "Gorro de Papai Noel na praia",
+       3
+      ],
+      [
+       "Dormir antes da meia-noite",
+       3
+      ],
+      [
+       "Papai Noel chegando de helicóptero",
+       3
+      ],
+      [
+       "Floco de neve caindo na língua",
+       3
+      ],
+      [
+       "Renas puxando o trenó no calor",
+       3
+      ],
+      [
+       "Comer a sobra da ceia no dia 25",
+       3
+      ],
+      [
+       "Dar tchau para o ano velho",
+       3
+      ],
+      [
+       "Embrulho que ninguém consegue abrir",
+       3
+      ]
+     ]
+    },
+    "fr": {
+     "id": "winter_wonder",
+     "name": "Féerie d'hiver",
+     "tier": "all",
+     "color": "9FE8FF",
+     "free": true,
+     "blurb": "Jours de neige, orteils gelés, douce pagaille.",
+     "cards": [
+      [
+       "Bataille de boules de neige",
+       1
+      ],
+      [
+       "Faire un bonhomme de neige",
+       1
+      ],
+      [
+       "Chocolat chaud",
+       1
+      ],
+      [
+       "Faire de la luge",
+       1
+      ],
+      [
+       "Patin à glace",
+       1
+      ],
+      [
+       "Enfiler ses moufles",
+       1
+      ],
+      [
+       "Rennes du Père Noël",
+       1
+      ],
+      [
+       "Descendre une piste de ski",
+       1
+      ],
+      [
+       "Attraper des flocons avec la langue",
+       1
+      ],
+      [
+       "Bonnet et écharpe",
+       1
+      ],
+      [
+       "Maison en pain d'épices",
+       1
+      ],
+      [
+       "Nez rouge de froid",
+       1
+      ],
+      [
+       "Glisser sur le verglas",
+       1
+      ],
+      [
+       "Faire un ange dans la neige",
+       1
+      ],
+      [
+       "Bûche de Noël",
+       2
+      ],
+      [
+       "Raclette",
+       2
+      ],
+      [
+       "Fondue savoyarde",
+       2
+      ],
+      [
+       "Marché de Noël",
+       2
+      ],
+      [
+       "Marrons chauds",
+       2
+      ],
+      [
+       "Construire un igloo",
+       2
+      ],
+      [
+       "Sapin qui perd ses aiguilles",
+       2
+      ],
+      [
+       "Bouillotte au lit",
+       2
+      ],
+      [
+       "Réveillon de la Saint-Sylvestre",
+       2
+      ],
+      [
+       "Gratter le pare-brise gelé",
+       2
+      ],
+      [
+       "Prendre le télésiège",
+       2
+      ],
+      [
+       "Crèche de Noël et ses santons",
+       2
+      ],
+      [
+       "Souliers devant la cheminée",
+       2
+      ],
+      [
+       "Papillotes en chocolat",
+       2
+      ],
+      [
+       "Boule à neige",
+       2
+      ],
+      [
+       "Feu de cheminée",
+       2
+      ],
+      [
+       "Tire-fesses qui te lâche",
+       3
+      ],
+      [
+       "Faire le chasse-neige à ski",
+       3
+      ],
+      [
+       "Classe de neige",
+       3
+      ],
+      [
+       "Marcher en chaussures de ski",
+       3
+      ],
+      [
+       "Stalactites au bord du toit",
+       3
+      ],
+      [
+       "Chaussettes mouillées dans les bottes",
+       3
+      ],
+      [
+       "Pull en laine qui gratte",
+       3
+      ],
+      [
+       "Ours polaire sur la banquise",
+       3
+      ],
+      [
+       "Saut à ski",
+       3
+      ],
+      [
+       "Biathlon",
+       3
+      ],
+      [
+       "Cheveux électriques sous le bonnet",
+       3
+      ],
+      [
+       "Calendrier des pompiers",
+       3
+      ],
+      [
+       "Les treize desserts de Provence",
+       3
+      ],
+      [
+       "Buée sur les lunettes",
+       3
+      ]
+     ]
+    },
+    "de": {
+     "id": "winter_wonder",
+     "name": "Winterwunderland",
+     "tier": "all",
+     "color": "9FE8FF",
+     "free": true,
+     "blurb": "Schneetage, kalte Zehen, gemütliches Chaos.",
+     "cards": [
+      [
+       "Schneemann bauen",
+       1
+      ],
+      [
+       "Schneeballschlacht",
+       1
+      ],
+      [
+       "Schlittenfahren",
+       1
+      ],
+      [
+       "Schneeengel machen",
+       1
+      ],
+      [
+       "Iglu bauen",
+       1
+      ],
+      [
+       "Heiße Schokolade",
+       1
+      ],
+      [
+       "Plätzchen backen",
+       1
+      ],
+      [
+       "Adventskalender öffnen",
+       1
+      ],
+      [
+       "Kalte Füße",
+       1
+      ],
+      [
+       "Eiszapfen",
+       1
+      ],
+      [
+       "Schlittschuhlaufen",
+       1
+      ],
+      [
+       "Skifahren",
+       1
+      ],
+      [
+       "Mütze, Schal und Handschuhe",
+       1
+      ],
+      [
+       "Zähneklappern",
+       1
+      ],
+      [
+       "Kerze am Adventskranz anzünden",
+       1
+      ],
+      [
+       "Weihnachtsmarkt",
+       2
+      ],
+      [
+       "Bratapfel",
+       2
+      ],
+      [
+       "Kinderpunsch",
+       2
+      ],
+      [
+       "Auf Glatteis ausrutschen",
+       2
+      ],
+      [
+       "Autoscheibe freikratzen",
+       2
+      ],
+      [
+       "Gebrannte Mandeln",
+       2
+      ],
+      [
+       "Wichteln",
+       2
+      ],
+      [
+       "Krippenspiel",
+       2
+      ],
+      [
+       "Weihnachtslieder singen",
+       2
+      ],
+      [
+       "Schneeflocken mit der Zunge fangen",
+       2
+      ],
+      [
+       "Den Rodelhang hochstapfen",
+       2
+      ],
+      [
+       "Am Kaminfeuer kuscheln",
+       2
+      ],
+      [
+       "Snowboarden",
+       2
+      ],
+      [
+       "Langlaufen",
+       2
+      ],
+      [
+       "Lebkuchenhaus verzieren",
+       2
+      ],
+      [
+       "Frau Holle schüttelt die Betten",
+       3
+      ],
+      [
+       "Schneegestöber",
+       3
+      ],
+      [
+       "Eingeschneit",
+       3
+      ],
+      [
+       "Zugefrorener See knackt",
+       3
+      ],
+      [
+       "Atemwolken in der Kälte",
+       3
+      ],
+      [
+       "Nasse Handschuhe auf der Heizung",
+       3
+      ],
+      [
+       "Vom Schlepplift fallen",
+       3
+      ],
+      [
+       "Im Skianzug aufs Klo müssen",
+       3
+      ],
+      [
+       "Auf weiße Weihnachten warten",
+       3
+      ],
+      [
+       "Möhrennase für den Schneemann",
+       3
+      ],
+      [
+       "Weihnachtspyramide dreht sich",
+       3
+      ],
+      [
+       "Eisstockschießen",
+       3
+      ],
+      [
+       "Brille beschlägt beim Reinkommen",
+       3
+      ],
+      [
+       "Wärmflasche im Bett",
+       3
+      ],
+      [
+       "Zwiebellook anziehen",
+       3
+      ]
+     ]
+    },
+    "ar": {
+     "id": "winter_wonder",
+     "name": "عجائب الشتاء",
+     "tier": "all",
+     "color": "9FE8FF",
+     "free": true,
+     "blurb": "مطر وبرد وسهرات دافئة.",
+     "cards": [
+      [
+       "سحلب ساخن",
+       1
+      ],
+      [
+       "المدفأة",
+       1
+      ],
+      [
+       "المطر الغزير",
+       1
+      ],
+      [
+       "مظلة تنقلب من الريح",
+       1
+      ],
+      [
+       "بطانية ثقيلة",
+       1
+      ],
+      [
+       "رجل الثلج",
+       1
+      ],
+      [
+       "معركة كرات الثلج",
+       1
+      ],
+      [
+       "قبعة صوفية",
+       1
+      ],
+      [
+       "القفازات",
+       1
+      ],
+      [
+       "عطلة الشتاء",
+       1
+      ],
+      [
+       "شاي بالزنجبيل",
+       1
+      ],
+      [
+       "كستناء مشوية",
+       1
+      ],
+      [
+       "البطاطا الحلوة من العربة",
+       1
+      ],
+      [
+       "زكام ونزلة برد",
+       1
+      ],
+      [
+       "الأسنان تصطك من البرد",
+       1
+      ],
+      [
+       "البرق يضيء السماء",
+       1
+      ],
+      [
+       "التخييم في البر",
+       2
+      ],
+      [
+       "نار المخيم ليلا",
+       2
+      ],
+      [
+       "ليلة باردة في الصحراء",
+       2
+      ],
+      [
+       "القفز فوق برك الماء",
+       2
+      ],
+      [
+       "سيارة تعلق في الوحل",
+       2
+      ],
+      [
+       "يوم ثلج نادر وإلغاء المدرسة",
+       2
+      ],
+      [
+       "النوم بجانب الصوبة",
+       2
+      ],
+      [
+       "تجفيف الملابس على المدفأة",
+       2
+      ],
+      [
+       "البس ثلاث طبقات يا ولد",
+       2
+      ],
+      [
+       "الشجار على أقرب مكان للمدفأة",
+       2
+      ],
+      [
+       "الجوارب الصوفية",
+       2
+      ],
+      [
+       "الضباب في طريق المدرسة",
+       2
+      ],
+      [
+       "تدفئة اليدين بالنفخ",
+       2
+      ],
+      [
+       "انقطاع الكهرباء في العاصفة",
+       2
+      ],
+      [
+       "الهروب من رذاذ سيارة مسرعة",
+       2
+      ],
+      [
+       "مسح البخار عن زجاج السيارة",
+       3
+      ],
+      [
+       "الرسم على زجاج النافذة المغبش",
+       3
+      ],
+      [
+       "الاختباء تحت البطانية مع الهاتف",
+       3
+      ],
+      [
+       "أول مطرة ورائحة التراب",
+       3
+      ],
+      [
+       "التزلج على منحدر ثلجي",
+       3
+      ],
+      [
+       "ماء المزراب على رأسك",
+       3
+      ],
+      [
+       "دلو تحت تسريب السقف",
+       3
+      ],
+      [
+       "تشغيل سخان الماء قبل الحمام بساعة",
+       3
+      ],
+      [
+       "انطفاء الصوبة في منتصف الليل",
+       3
+      ],
+      [
+       "حبات البرد تضرب السيارة",
+       3
+      ],
+      [
+       "الجاكيت فوق ملابس النوم",
+       3
+      ],
+      [
+       "قهوة على الحطب في البر",
+       3
+      ],
+      [
+       "الخروج من الفراش في الصباح البارد",
+       3
+      ],
+      [
+       "أغنية يا مطرة حطي حطي",
+       3
+      ]
+     ]
+    }
    }
   }
  ]
