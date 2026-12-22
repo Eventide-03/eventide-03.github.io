@@ -272,3 +272,5 @@ body.tw {
 }
 body.tw .hero h1 .accent { color: var(--pink); text-shadow: 0 0 18px rgba(255, 46, 154, .6); }
 body.tw .card h3 { color: var(--sea); }
+body.tw .shots { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 720px) { body.tw .shots { grid-template-columns: repeat(2, 1fr); } }

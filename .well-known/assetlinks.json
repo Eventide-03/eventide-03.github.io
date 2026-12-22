@@ -5,6 +5,9 @@
       "namespace": "android_app",
       "package_name": "dev.twistup.twistup",
       "sha256_cert_fingerprints": [
+        "3D:F5:9A:9F:86:65:D7:32:9D:77:30:91:72:97:E5:A1:84:FF:C3:1D:78:47:CE:46:EB:75:CF:EF:F6:6B:B8:67",
+        "36:A3:00:23:A5:6F:27:84:69:70:C2:A9:3E:D6:6F:3A:75:44:77:02:3D:C3:6D:31:24:17:81:F5:B4:13:77:F4",
+        "4F:C1:63:C1:8E:F5:7A:32:9D:AE:FC:BE:F2:91:15:E5:F0:F8:14:8B:D7:22:B7:90:20:AE:F1:DF:4A:4B:41:A4",
         "17:16:09:DF:2A:E7:25:60:43:A6:F1:84:6B:79:AB:DF:44:EB:83:46:D0:C9:10:3E:14:9D:3B:BF:85:BD:F7:0E",
         "B8:DD:FB:BD:F1:83:25:EA:2C:CE:A4:50:C9:68:21:1F:6F:BB:07:2A:B9:0C:52:4C:A5:04:4F:33:2F:7D:61:16"
       ]
