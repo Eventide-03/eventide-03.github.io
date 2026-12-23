@@ -90,6 +90,8 @@ header nav a:hover, header nav a[aria-current="page"] { color: var(--text); }
   font-weight: 700;
   font-size: 15px;
 }
+a.badge.store { background: var(--gold); border-color: var(--gold); color: var(--bg); text-decoration: none; }
+a.badge.store:hover { color: var(--bg); filter: brightness(1.12); }
 
 .shots {
   display: grid;
